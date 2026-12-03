@@ -7,7 +7,7 @@ import { personalProfile } from "@/data/siteData";
 export const metadata: Metadata = {
   title: "Contact & Request Proposal",
   description:
-    "Hubungi Chandra Alem untuk konsultasi scoping gratis, NDA, dan penawaran layanan Penetration Testing.",
+    "Hubungi PetapaSec untuk konsultasi scoping gratis, NDA, dan penawaran layanan Penetration Testing.",
 };
 
 export default function ContactPage() {

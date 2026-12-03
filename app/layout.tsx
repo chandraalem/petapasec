@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | PetapaSec",
   },
   description:
-    "Layanan Penetration Testing & Security Assessment independen oleh Chandra Alem. Web, API, Mobile, Network, Cloud Security, dan Source Code Review dengan standar OWASP & PTES.",
+    "Layanan Penetration Testing & Security Assessment independen oleh PetapaSec. Web, API, Mobile, Network, Cloud Security, dan Source Code Review dengan standar OWASP & PTES.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

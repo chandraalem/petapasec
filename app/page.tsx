@@ -36,7 +36,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl">
-                Saya <strong className="text-[#0D3D5B]">{personalProfile.fullName}</strong>,
+                Kami <strong className="text-[#0D3D5B]">{personalProfile.brandName}</strong>,
                 praktisi keamanan siber independen yang membantu perusahaan dan
                 startup menguji ketahanan aplikasi Web, API, Mobile, Cloud, hingga
                 Jaringan secara menyeluruh dengan laporan teknis yang jelas dan
@@ -227,13 +227,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Work With Me */}
+      {/* Why PetapaSec */}
       <section className="py-16 sm:py-24 bg-gradient-to-b from-white to-[#F3F7FA] border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-5">
               <span className="text-xs font-semibold uppercase tracking-widest text-[#1A73E8]">
-                Why Work With Me
+                Why PetapaSec
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl font-bold text-[#0D3D5B] mt-2 mb-4">
                 Pendekatan Praktis, Bukan Sekadar Automated Scan
@@ -248,7 +248,7 @@ export default function HomePage() {
                 href="/about"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A73E8] hover:text-[#0D3D5B] transition-colors"
               >
-                Kenali Profil &amp; Kredensial Saya
+                Kenali Profil &amp; Kredensial Kami
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

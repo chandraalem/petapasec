@@ -38,7 +38,7 @@ export interface CertificationItem {
 
 export const personalProfile = {
   brandName: "PetapaSec",
-  fullName: "Mukhamad Chandra Alem",
+  fullName: "PetapaSec",
   tagline: "Independent Penetration Testing & Security Assessment",
   email: "chandraalem@gmail.com",
   linkedin: "https://linkedin.com/in/mukhamad-chandra-alem",

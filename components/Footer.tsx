@@ -18,7 +18,7 @@ export function Footer() {
                   {personalProfile.brandName}
                 </p>
                 <p className="text-xs text-[#1A73E8] font-medium">
-                  Independent Pentest Consultant
+                  Independent Pentest &amp; Security
                 </p>
               </div>
             </div>
@@ -67,7 +67,7 @@ export function Footer() {
                   href="/about"
                   className="text-slate-600 hover:text-[#1A73E8] transition-colors"
                 >
-                  About Me
+                  About Us
                 </Link>
               </li>
               <li>
@@ -140,7 +140,7 @@ export function Footer() {
 
         <div className="mt-12 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-            &copy; 2026 {personalProfile.fullName}. Independent Security &amp;
+            &copy; 2026 {personalProfile.brandName}. Independent Security &amp;
             Penetration Testing Services.
           </p>
           <p>All engagements conducted strictly under written authorization &amp; NDA.</p>

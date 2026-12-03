@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Tentang Mukhamad Chandra Alem — Independent Penetration Testing & Cybersecurity Consultant dengan pengalaman 6+ tahun di enterprise security.",
+    "Tentang PetapaSec — Independent Penetration Testing & Cybersecurity Consultant dengan pengalaman 6+ tahun di enterprise security.",
 };
 
 export default function AboutPage() {
@@ -22,13 +22,13 @@ export default function AboutPage() {
       <section className="bg-gradient-to-br from-white via-[#F3F7FA] to-[#E4EFF8] py-16 sm:py-24 border-b border-[#E5E7EB]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="inline-block px-3.5 py-1 rounded-full bg-white border border-[#D4E4F4] text-xs font-semibold uppercase tracking-wider text-[#1A73E8] mb-5">
-            Tentang Saya / About
+            Tentang Kami / About
           </span>
           <h1 className="font-heading text-4xl sm:text-5xl font-bold text-[#0D3D5B] tracking-tight mb-6">
-            {personalProfile.fullName}
+            {personalProfile.brandName}
           </h1>
           <p className="text-base sm:text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
-            Independent Penetration Tester &amp; Cybersecurity Engineer yang
+            Independent Penetration Testing &amp; Cybersecurity Practice yang
             berfokus pada pengujian keamanan aplikasi, API, dan infrastruktur
             enterprise dengan pendekatan objektif dan engineering-first.
           </p>
@@ -48,13 +48,13 @@ export default function AboutPage() {
               </h2>
               <p className="text-slate-600 leading-relaxed">
                 Dengan pengalaman lebih dari 6 tahun di bidang keamanan siber
-                enterprise, saya terbiasa berada di garis depan implementasi,
+                enterprise, kami terbiasa berada di garis depan implementasi,
                 operasional, dan validasi kontrol keamanan—mulai dari Firewall,
                 IPS, WAF/Load Balancer, hingga Data Loss Prevention (DLP).
               </p>
               <p className="text-slate-600 leading-relaxed">
                 Latar belakang tersebut memberikan sudut pandang berbeda saat
-                melakukan Penetration Testing: saya tidak hanya mencari celah
+                melakukan Penetration Testing: kami tidak hanya mencari celah
                 keamanan pada Web, API, Mobile, maupun Jaringan, tetapi juga
                 memahami bagaimana arsitektur produksi bekerja sehingga
                 rekomendasi remediasi dapat langsung diterapkan tim developer dan

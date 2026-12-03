@@ -18,8 +18,8 @@ const robotoSlab = Roboto_Slab({
 
 export const metadata: Metadata = {
   title: {
-    default: "Chandra Alem — Independent Penetration Testing & Security Assessment",
-    template: "%s | Chandra Alem Security",
+    default: "PetapaSec — Independent Penetration Testing & Security Assessment",
+    template: "%s | PetapaSec",
   },
   description:
     "Layanan Penetration Testing & Security Assessment independen oleh Chandra Alem. Web, API, Mobile, Network, Cloud Security, dan Source Code Review dengan standar OWASP & PTES.",
